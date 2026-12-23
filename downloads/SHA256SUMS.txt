@@ -1,0 +1,2 @@
+a2d4c1cc096f0d3d3084243ab713357d305a417943fbd77566380a23809ad84e  SolumLabelStudio-debug.apk
+ff8b98c4295fa94cf0a3831518d8088958506adb2ee81eb616e1b9e52945c227  SolumLabelStudio-windows.zip
